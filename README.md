@@ -1,6 +1,6 @@
 # Dados suplementares do TCC — Cowrie
 
-**Trabalho:** Monitoramento e Análise de Atividades Maliciosas em Serviços SSH Utilizando o Honeypot Cowrie  
+**Trabalho:** Monitoramento e Análise de interações em Serviços SSH Utilizando o Honeypot Cowrie  
 **Autor:** Diego Fernando Pereira Cavalcanti  
 **Instituição:** Universidade Tuiuti do Paraná — Bacharelado em Ciência da Computação  
 **Ano:** 2026  
@@ -101,8 +101,6 @@ Referência sugerida:
 > CAVALCANTI, Diego Fernando Pereira. Dados suplementares do TCC: monitoramento e análise de atividades maliciosas em serviços SSH utilizando o honeypot Cowrie. Versão v1.0. GitHub, 2026. Disponível em: https://github.com/Diego-Cavalcanti-Dev/tcc-cowrie-logs/releases/tag/v1.0. Acesso em: 14 nov. 2026.
 
 ## Acesso e limites
-
-O repositório permanece privado. A banca precisa de autorização de acesso na conta GitHub ou de uma cópia fornecida pelo autor. A versão privada não constitui publicação aberta dos dados.
 
 Os registros podem conter IPs, credenciais apresentadas ao honeypot e comandos recebidos. Esta versão não é declarada anonimizada. Qualquer disponibilização pública deve ser precedida de revisão e documentação das alterações, com preservação dos originais e novos hashes para as cópias modificadas.
 
